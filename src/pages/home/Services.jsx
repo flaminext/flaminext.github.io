@@ -74,6 +74,7 @@ export default function ServicesSection() {
   return (
     <section
       ref={containerRef}
+      id="services"
       className="relative py-20 lg:py-32 bg-white overflow-hidden"
     >
       {/* Animated Background Elements */}
