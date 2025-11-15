@@ -36,7 +36,7 @@ const Footer = () => {
     "Web Development",
     "Mobile Apps",
     "UI/UX Design",
-    "Digital Marketing",
+    // "Digital Marketing",
     "Consultation",
   ];
 
@@ -108,7 +108,7 @@ const Footer = () => {
                 </div>
                 <div className="flex items-center gap-3 text-gray-300">
                   <Phone className="w-5 h-5 text-blue-400 shrink-0" />
-                  <span className="text-sm">+1 (555) 123-4567</span>
+                  <span className="text-sm">+6282138109809</span>
                 </div>
                 <div className="flex items-center gap-3 text-gray-300">
                   <MapPin className="w-5 h-5 text-blue-400 shrink-0" />

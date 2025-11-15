@@ -4,20 +4,20 @@ const NavLink = {
     label: "Home",
   },
   services: {
-    to: "/services",
+    to: "#services",
     label: "Services",
   },
   about: {
-    to: "/about",
+    to: "#tech",
     label: "About",
   },
-  project: {
-    to: "/project",
-    label: "Project",
+  portfolio: {
+    to: "#portfolio",
+    label: "Portfolio",
   },
-  help: {
-    to: "/help",
-    label: "Help",
-  },
+  // help: {
+  //   to: "/help",
+  //   label: "Help",
+  // },
 };
 export default NavLink;

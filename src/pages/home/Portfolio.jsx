@@ -207,7 +207,7 @@ export default function Portfolio() {
   };
 
   return (
-    <section ref={containerRef} className="relative z-0">
+    <section ref={containerRef} id="portfolio" className="relative z-0">
       {isMobile ? (
         // Mobile Version - Carousel
         <div className="py-20 px-4">

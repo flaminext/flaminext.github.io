@@ -314,7 +314,7 @@ export default function TechStackSection() {
   const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
 
   return (
-    <section className="relative bg-white overflow-hidden">
+    <section id="tech" className="relative bg-white overflow-hidden">
       {/* Tech Stack Section */}
       <div ref={containerRef} className="relative py-16 lg:py-32">
         {/* Decorative Elements */}
